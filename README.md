@@ -1,8 +1,8 @@
 # CodeIgniter Notes
 
-A beginner-friendly, chapter-based learning path for building PHP web applications with CodeIgniter 4. The course moves from setup and the MVC request flow through routing, forms, databases, APIs, security, testing, deployment, and practical projects.
+A beginner-friendly, chapter-based learning path for building PHP web applications with CodeIgniter 4. The course moves from setup and the MVC request flow through routing, forms, databases, APIs, security, testing, deployment, and practical projects. Every chapter includes explanations, examples, exercises with answers, and a solved coding challenge or guided project.
 
-This repository currently contains 84 planned chapters. The Markdown files in the chapters folder are empty starting points and will be filled with original explanations, practical examples, exercises with answers, and solved coding challenges.
+This repository contains 84 completed learning chapters. Work through the chapters in order, practice the examples locally, and adapt framework-specific details to the CodeIgniter version installed in your project.
 
 ## Who these notes are for
 
@@ -39,7 +39,7 @@ Framework requirements and APIs can change between releases. Lessons should stat
 
 ## Chapter map
 
-Chapter files are intentionally empty until their lessons are written. Each link opens the matching chapter file.
+Each link opens a completed lesson. Chapters 077–080 are guided projects; Chapters 081–084 contain review exercises, a solved quiz, a glossary, and a practical study plan.
 
 ### Foundations and setup
 
@@ -155,5 +155,6 @@ These learning notes are distributed under the MIT License. See [LICENSE](LICENS
 
 ## Progress
 
-- Planned chapters: 84
-- Lesson content: not yet written
+- Completed chapters: 84 of 84
+- Chapter files: all contain learning material, examples, exercises with answers, and solved challenges or project solutions.
+- Repository status: complete; each chapter was committed and pushed individually.
